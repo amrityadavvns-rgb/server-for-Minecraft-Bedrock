@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MCBE Top Servers</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#0b0b0b;
+  color:white;
+}
+header{
+  background:#111;
+  padding:15px;
+  text-align:center;
+  font-size:22px;
+  color:#00ffcc;
+  box-shadow:0 0 10px #00ffcc;
+}
+#search{
+  width:90%;
+  margin:15px auto;
+  display:block;
+  padding:10px;
+  border-radius:6px;
+  border:none;
+  outline:none;
+  font-size:16px;
+}
+.server{
+  background:#151515;
+  margin:10px;
+  padding:12px;
+  border-radius:8px;
+  box-shadow:0 0 6px #00ffcc;
+}
+.server h3{
+  margin:0;
+  color:#00ffcc;
+}
+.tag{
+  display:inline-block;
+  background:#00ffcc;
+  color:black;
+  padding:2px 6px;
+  border-radius:4px;
+  font-size:12px;
+  margin:4px 4px 4px 0;
+}
+button{
+  margin-top:6px;
+  padding:6px 10px;
+  border:none;
+  border-radius:5px;
+  background:#00ffcc;
+  cursor:pointer;
+}
+footer{
+  text-align:center;
+  padding:12px;
+  font-size:12px;
+  color:gray;
+}
+</style>
+</head>
+<body>
+
+<header>🔥 MCBE TOP SERVERS 🔥</header>
+
+<input type="text" id="search" placeholder="Search server name or gamemode..." onkeyup="searchServer()">
+
+<div id="servers">
+
+<!-- SERVER TEMPLATE -->
+<div class="server">
+  <h3>NetherGames</h3>
+  <div class="tag">PvP</div><div class="tag">CPvP</div>
+  IP: play.nethergames.org <br> Port: 19132<br>
+  <button onclick="copyIP('play.nethergames.org','19132')">Copy IP</button>
+</div>
+
+<div class="server">
+  <h3>The Hive</h3>
+  <div class="tag">Minigames</div>
+  IP: geo.hivebedrock.network <br> Port: 19132<br>
+  <button onclick="copyIP('geo.hivebedrock.network','19132')">Copy IP</button>
+</div>
+
+<div class="server">
+  <h3>CubeCraft</h3>
+  <div class="tag">SkyWars</div><div class="tag">PvP</div>
+  IP: play.cubecraft.net <br> Port: 19132<br>
+  <button onclick="copyIP('play.cubecraft.net','19132')">Copy IP</button>
+</div>
+
+<div class="server">
+  <h3>Zeqa</h3>
+  <div class="tag">Practice</div><div class="tag">CPvP</div>
+  IP: zeqa.net <br> Port: 19132<br>
+  <button onclick="copyIP('zeqa.net','19132')">Copy IP</button>
+</div>
+
+<div class="server">
+  <h3>Lifeboat</h3>
+  <div class="tag">Survival</div><div class="tag">Minigames</div>
+  IP: play.lbsg.net <br> Port: 19132<br>
+  <button onclick="copyIP('play.lbsg.net','19132')">Copy IP</button>
+</div>
+
+<div class="server">
+  <h3>HyperLands</h3>
+  <div class="tag">PvP</div>
+  IP: play.hyperlandsmc.net <br> Port: 19132<br>
+  <button onclick="copyIP('play.hyperlandsmc.net','19132')">Copy IP</button>
+</div>
+
+<div class="server">
+  <h3>Galaxite</h3>
+  <div class="tag">Minigames</div>
+  IP: play.galaxite.net <br> Port: 19132<br>
+  <button onclick="copyIP('play.galaxite.net','19132')">Copy IP</button>
+</div>
+
+<div class="server">
+  <h3>Mineville</h3>
+  <div class="tag">Roleplay</div>
+  IP: play.mineville.org <br> Port: 19132<br>
+  <button onclick="copyIP('play.mineville.org','19132')">Copy IP</button>
+</div>
+
+<div class="server">
+  <h3>CosmicPE</h3>
+  <div class="tag">Factions</div>
+  IP: play.cosmicpe.net <br> Port: 19132<br>
+  <button onclick="copyIP('play.cosmicpe.net','19132')">Copy IP</button>
+</div>
+
+<div class="server">
+  <h3>FadeCloud</h3>
+  <div class="tag">Prison</div>
+  IP: play.fadecloud.com <br> Port: 19132<br>
+  <button onclick="copyIP('play.fadecloud.com','19132')">Copy IP</button>
+</div>
+
+<div class="server">
+  <h3>ManaCube</h3>
+  <div class="tag">SMP</div><div class="tag">Skyblock</div>
+  IP: play.manacube.com <br> Port: 19132<br>
+  <button onclick="copyIP('play.manacube.com','19132')">Copy IP</button>
+</div>
+
+<div class="server">
+  <h3>WildPvP</h3>
+  <div class="tag">Hardcore</div><div class="tag">PvP</div>
+  IP: play.wildpvp.net <br> Port: 19132<br>
+  <button onclick="copyIP('play.wildpvp.net','19132')">Copy IP</button>
+</div>
+
+<div class="server">
+  <h3>Jartex</h3>
+  <div class="tag">Practice</div>
+  IP: play.jartexnetwork.com <br> Port: 19132<br>
+  <button onclick="copyIP('play.jartexnetwork.com','19132')">Copy IP</button>
+</div>
+
+<div class="server">
+  <h3>Lucky Network</h3>
+  <div class="tag">LuckyBlock</div>
+  IP: play.luckynetwork.net <br> Port: 19132<br>
+  <button onclick="copyIP('play.luckynetwork.net','19132')">Copy IP</button>
+</div>
+
+</div>
+
+<footer>
+© 2025 MCBE Server List | Made by Gamer 💚
+</footer>
+
+<script>
+function copyIP(ip,port){
+  navigator.clipboard.writeText(ip + ":" + port);
+  alert("Copied: " + ip + ":" + port);
+}
+
+function searchServer(){
+  let input=document.getElementById("search").value.toLowerCase();
+  let servers=document.getElementsByClassName("server");
+  for(let i=0;i<servers.length;i++){
+    let txt=servers[i].innerText.toLowerCase();
+    servers[i].style.display = txt.includes(input) ? "block" : "none";
+  }
+}
+</script>
+
+</body>
+</html>
